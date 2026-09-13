@@ -3,7 +3,7 @@
 Effective date: 2026-08-18
 
 Der Die Das ("the app") is a German language learning game published by
-Saurav Jain (contact: jainsaurav1102@gmail.com).
+Puneet  (contact: Puneetbbkpweb@gmail.com).
 
 ## Data collection
 The app does not collect, store, transmit, or share any personal data.
@@ -27,4 +27,4 @@ If this policy ever changes, the updated version will be posted at this URL
 before the change takes effect.
 
 ## Contact
-Questions? Email jainsaurav1102@gmail.com.
+Questions? Email Puneetbbkpweb@gmail.com.
